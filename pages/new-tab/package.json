@@ -30,7 +30,7 @@
     "@extension/vite-config": "workspace:*",
     "sass": "1.79.4",
     "postcss-load-config": "^6.0.1",
-    "cross-env": "^7.0.3"
+    "cross-env": "^10.1.0"
   },
   "postcss": {
     "plugins": {
