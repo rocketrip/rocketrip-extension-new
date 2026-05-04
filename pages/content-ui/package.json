@@ -33,6 +33,6 @@
     "@extension/hmr": "workspace:*",
     "@extension/vite-config": "workspace:*",
     "concurrently": "^9.0.1",
-    "cross-env": "^7.0.3"
+    "cross-env": "^10.1.0"
   }
 }
